@@ -138,7 +138,7 @@ to work.
 the umbrella with `pip install scitex[events]` to use as
 `scitex.events` (Python) or `scitex events ...` (CLI).
 
->Four Freedoms for Research
+>Four Freedoms for Scientific Research
 >
 >0. The freedom to **run** your research anywhere — your machine, your terms.
 >1. The freedom to **study** how every step works — from raw data to final manuscript.
